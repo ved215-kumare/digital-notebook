@@ -1,0 +1,6 @@
+{
+  "name": "Julian's Notebook",
+  "description": "A premium, distraction-free digital diary and notebook with full CRUD, revision reminders, goals tracker, day manager, and user auth, supporting MongoDB and Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
